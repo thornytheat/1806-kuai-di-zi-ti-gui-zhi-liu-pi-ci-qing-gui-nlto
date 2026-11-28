@@ -1,0 +1,14 @@
+locker_TITLE = '快递自提柜滞留批次清柜'
+locker_ROLE = '末端站点调度员'
+locker_DOCUMENT = '清柜任务单'
+locker_OUTCOME = '晚班前可释放格口'
+locker_UNIT = '格'
+locker_ACTION = '分派定时清柜'
+locker_HOLD = '冻结争议件格口'
+locker_BASE_CAPACITY = 215
+locker_CAPACITY_LABEL = '运力可处理格口'
+locker_AREA_NAMES = ('学校柜', '社区柜', '产业园柜')
+locker_BRIEF = '按晚峰入柜压力安排清柜，格口占用与预计释放件数分别对账。'
+locker_FIELDS = (('stay_hours', '格口滞留时长', '2', '40'), ('blocked_cells', '锁闭格口', '2', '36'), ('peak_orders', '晚峰寄存件', '3', '49'), ('notice_age', '末次通知距今', '1', '16'))
+locker_ALGORITHM = 'quantile'
+locker_CLASSIFICATION = False
